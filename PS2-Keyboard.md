@@ -1,3 +1,3 @@
 # PS/2 Keyboard
 
-![](https://drive.google.com/file/d/1E3__JEj0evgqPy6tC4ZbsaDuBVP1vc9Q/view?usp=sharing)
+![](https://lh3.googleusercontent.com/2QfYlH6Mg_f0SO-giZ9CJm-0brVbNO5YGgqd4KpeR957tt7FV2CmFfnU2MN8n9Xedj5_LzRZXGkb0Xn4EyyA=w1680-h871)
