@@ -1,1 +1,1 @@
-1. PS/2 Keyboard
+1. [PS/2 Keyboard](https://github.com/lennardwalter/yaku/wiki/Drivers/PS/2_Keyboard)
