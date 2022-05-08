@@ -15,7 +15,7 @@ Pointer to task
 Pauses a task
 #### Parameters:
 1. `task_t* task` pointer to task which should get paused
-### `void task_pause(task_t* task);`
+### `void task_resume(task_t* task);`
 Resumes a task, sets its state to sleeping first, on next switch task_state gets checked and if it was not sleeping before, the task will continue
 #### Parameters:
 1. `task_t* task` pointer to task which should get resumed
